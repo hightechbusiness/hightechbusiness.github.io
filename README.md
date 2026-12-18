@@ -24,13 +24,13 @@ El cierre destaca Meli Propuestas y enlaza a su historia y herramientas. El cont
 
 ## Formación y recorrido profesional
 
-La sección de crecimiento conecta los proyectos con tres credenciales verificables: Google Project Management (programa completado), Introduction to Software Engineering de IBM (curso completado) y Crash Course on Python de Google (curso completado). La formación más amplia con IBM se presenta como aprendizaje en curso, sin atribuir un programa completo obtenido. Incluye el [perfil profesional de Martin Yu en LinkedIn](https://www.linkedin.com/in/martin-yu/).
+La sección de crecimiento conecta los proyectos con tres credenciales verificables: Google Project Management (programa completado), Introduction to Software Engineering de IBM (curso completado) y AI App Building en Coursera (curso completado). La formación más amplia con IBM se presenta como aprendizaje en curso, sin atribuir un programa completo obtenido. Incluye el [perfil profesional de Martin Yu en LinkedIn](https://www.linkedin.com/in/martin-yu/).
 
 ## Aportes
 
 Podés abrir un issue para sugerir una mejora de la presentación. Para Meli Propuestas, usá su [repositorio](https://github.com/hightechbusiness/meli-propuestas-by-martin-yu). No incluyas datos de clientes ni condiciones comerciales particulares. Una estrella ayuda a dar visibilidad al trabajo y es opcional.
 
-Contacto profesional: ext_maryu@mercadolibre.com.
+Contacto profesional: thehightechbusiness@gmail.com.
 
 ## Alcance público
 
