@@ -5,7 +5,7 @@
 - Sitio de referencia: https://hightechbusiness.github.io/
 - Repositorio: https://github.com/hightechbusiness/hightechbusiness.github.io
 - Perfil profesional: https://www.linkedin.com/in/martin-yu/
-- Contacto: ext_maryu@mercadolibre.com
+- Contacto: thehightechbusiness@gmail.com
 - Identificador técnico: `MY-PUNTO-EN-COMUN-2026`.
 
 ## Aportes y evolución
