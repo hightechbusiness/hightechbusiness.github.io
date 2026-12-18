@@ -1,53 +1,31 @@
-# Martin Yu · Punto en común
+# Martin Yu · Perfil
 
-Ideas, proyectos y aprendizaje alrededor de negocios, información y tecnología.
+Ideas que se convierten en herramientas: servicios de datos, proyectos y formación.
 
-[Recorrer la presentación](https://hightechbusiness.github.io/) · [Explorar proyectos](https://hightechbusiness.github.io/#proyectos)
+[Ver el perfil](https://hightechbusiness.github.io/) · [Servicios · MyDots](https://mydots.pages.dev/)
 
-## Los espacios del proyecto
+## Qué hay en el perfil
 
-- **Meli Propuestas · edición inicial:** generador público para preparar un PDF en español o chino. [Abrir](https://hightechbusiness.github.io/meli-propuestas-by-martin-yu/inicial/?inicio=1).
-- **Meli Propuestas · edición del equipo:** la edición ampliada del mismo proyecto, con acceso verificado. [Conocer el espacio](https://hightechbusiness.github.io/meli-propuestas-by-martin-yu/equipo/).
-- **Punto en común:** este portafolio reúne el origen, las decisiones, el progreso y las exploraciones visuales. Se mantiene en evolución.
+- **Servicios · MyDots:** mi marca de servicios de datos (tableros, automatización y herramientas SaaS B2B).
+- **Meli Propuestas:** una herramienta que armé en mi trabajo para preparar propuestas claras. Tiene una [edición inicial](https://hightechbusiness.github.io/meli-propuestas-by-martin-yu/) y un [espacio para el equipo](https://hightechbusiness.github.io/meli-propuestas-by-martin-yu/equipo/). Es de uso interno y no es un servicio comercial.
+- **Formación:** Google Project Management, Introduction to Software Engineering (IBM) y AI App Building, con sus credenciales verificables.
 
-Las dos ediciones de Meli Propuestas pertenecen al mismo proyecto; no se cuentan como productos independientes. Los estados describen funciones disponibles y trabajo pendiente, sin porcentajes de avance ni resultados comerciales supuestos.
-
-## El recorrido
-
-Ideas → planes → propuestas → crecimiento → proyectos.
-
-Una gota central abre el recorrido sobre negro. El impacto revela ondas de agua con un arcoíris suave y después da paso a una cascada de luz que acompaña la historia. La entrada dura once segundos y continúa automáticamente por los momentos y proyectos.
-
-Podés pausar, omitir la entrada, recorrer con scroll o volver a verla. La rueda, el gesto táctil y las teclas de navegación detienen el avance automático para permitir la lectura. Se respeta la preferencia de movimiento reducido.
-
-El cierre destaca Meli Propuestas y enlaza a su historia y herramientas. El contacto abre un borrador de Gmail que la persona puede revisar y enviar.
-
-## Formación y recorrido profesional
-
-La sección de crecimiento conecta los proyectos con tres credenciales verificables: Google Project Management (programa completado), Introduction to Software Engineering de IBM (curso completado) y AI App Building en Coursera (curso completado). La formación más amplia con IBM se presenta como aprendizaje en curso, sin atribuir un programa completo obtenido. Incluye el [perfil profesional de Martin Yu en LinkedIn](https://www.linkedin.com/in/martin-yu/).
-
-## Aportes
-
-Podés abrir un issue para sugerir una mejora de la presentación. Para Meli Propuestas, usá su [repositorio](https://github.com/hightechbusiness/meli-propuestas-by-martin-yu). No incluyas datos de clientes ni condiciones comerciales particulares. Una estrella ayuda a dar visibilidad al trabajo y es opcional.
-
-Contacto profesional: thehightechbusiness@gmail.com.
+El inicio muestra dos redes, “negocio” y “datos”, unidas por una línea de luz en un punto común. Respeta la preferencia de movimiento reducido.
 
 ## Alcance público
 
-Este repositorio contiene sólo la presentación estática. No contiene el maestro interno de tasas, datos de clientes, registros de actividad del equipo, credenciales ni respaldos operativos. No incorpora un contador ni envía eventos de uso a un servidor propio.
+Este repositorio contiene sólo la presentación estática (HTML, CSS y JavaScript propios, sin bibliotecas externas). No contiene datos de clientes, condiciones comerciales, credenciales ni respaldos. No usa contadores ni envía eventos de uso.
 
-Hoy trabajo en Mercado Libre. Este espacio es un proyecto personal e independiente; no es un sitio oficial de Mercado Pago ni representa una oferta de consultoría.
+Trabajo en Mercado Libre. Este perfil es personal e independiente y no representa a Mercado Libre ni a Mercado Pago.
+
+Contacto profesional: thehightechbusiness@gmail.com · [LinkedIn](https://www.linkedin.com/in/martin-yu/).
 
 ## Versión
 
-v0.3.2 · El origen de una idea. Edición elegida con ondas arcoíris.
-
-El código empaquetado incluye Three.js y conserva su licencia MIT completa. Los nombres y logos de Mercado Pago se usan para identificar el proyecto relacionado; pertenecen a sus titulares.
+Perfil v1.5 · estilo MyDots (18/12/2026). La portada anterior (v0.3.2, la gota con ondas) queda en el historial del repositorio.
 
 ## Autoría y permisos
 
-Responsable del proyecto y dirección creativa: **Martin Yu**. [Autoría y procedencia](AUTHORS.md), [derechos y permisos sobre aportes propios](LICENSE) y [licencias de terceros](THIRD-PARTY-NOTICES.txt).
+Responsable del proyecto y dirección creativa: **Martin Yu**. [Autoría y procedencia](AUTHORS.md), [derechos y permisos sobre aportes propios](LICENSE) y [avisos de terceros](THIRD-PARTY-NOTICES.txt).
 
-Se permite navegar y usar normalmente la web. El aviso propio no concede una licencia general de reutilización y conserva los derechos legales, permisos anteriores, funciones permitidas de GitHub y licencias de terceros. La MIT de Three.js no se presenta como licencia de todo el proyecto.
-
-Los metadatos y firmas `MY-PUNTO-EN-COMUN-2026` documentan la atribución de una versión; no impiden copiar, no rastrean visitantes y no constituyen un registro oficial ante la DNDA.
+Se permite navegar y usar normalmente la web. El aviso propio no concede una licencia general de reutilización. Los metadatos `MY-PUNTO-EN-COMUN-2026` documentan la atribución de una versión; no impiden copiar, no rastrean visitantes y no constituyen un registro oficial ante la DNDA.
