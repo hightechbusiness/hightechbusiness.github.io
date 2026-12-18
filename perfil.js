@@ -1,4 +1,6 @@
 "use strict";
+/* Si alguien mete esta página dentro de un marco ajeno, se sale del marco (GitHub Pages no permite el encabezado frame-ancestors). */
+if(window.top!==window.self){try{window.top.location.replace(window.self.location.href)}catch(e){document.documentElement.style.visibility="hidden"}}
 /* Dirección del sitio de servicios. Vacía = todavía no es público (muestra "Muy pronto"). */
 const SERVICIOS_URL='https://mydots.pages.dev/';
 (()=>{
