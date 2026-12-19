@@ -6,7 +6,7 @@ Ideas que se convierten en herramientas: servicios de datos, proyectos y formaci
 
 ## Qué hay en el perfil
 
-- **Servicios · MyDots:** mi marca de servicios de datos (tableros, automatización y herramientas SaaS B2B).
+- **Servicios · MyDots:** mi marca de servicios: páginas web, herramientas SaaS a medida y automatización con IA.
 - **Meli Propuestas:** una herramienta que armé en mi trabajo para preparar propuestas claras. Tiene una [edición inicial](https://hightechbusiness.github.io/meli-propuestas-by-martin-yu/) y un [espacio para el equipo](https://hightechbusiness.github.io/meli-propuestas-by-martin-yu/equipo/). Es de uso interno y no es un servicio comercial.
 - **Formación:** Google Project Management, Introduction to Software Engineering (IBM) y AI App Building, con sus credenciales verificables.
 
