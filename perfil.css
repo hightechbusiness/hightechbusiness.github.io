@@ -184,3 +184,13 @@ section{padding:clamp(72px,10vw,120px) 0}
 .c-gold{color:#ffe478}.c-muted{color:#6b7280}.c-kw{color:#c59bff}.mono{font-family:var(--mono)}
 .pt-s{padding-top:20px}.band{background:var(--ink-2);border-block:1px solid var(--line)}
 .bars .h1{height:46%}.bars .h2{height:58%}.bars .h3{height:52%}.bars .h4{height:70%}.bars .h5{height:78%}.bars .h6{height:100%}
+
+/* Celular: más compacto y sin desbordes */
+@media (max-width:760px){
+ section{padding:48px 0}
+ .orb .cap,.cap{white-space:normal!important;width:92%!important;text-align:center;font-size:11.5px!important;line-height:1.4;bottom:-18px!important}
+ .mini{gap:6px}.mini div{padding:8px 9px;min-width:0}.mini b{font-size:14px}.mini small{font-size:10px;letter-spacing:.06em}.mini i{font-size:11px}
+ .door .bars{display:none}
+ .prin{gap:10px;margin-top:20px}.prin div{padding:16px}.prin h3{font-size:17px;margin:6px 0 4px}.prin p{font-size:14px;margin:0}
+ .learn{gap:10px}.cred{padding:16px;gap:6px}.cred h3{font-size:16.5px}.cred p{font-size:13.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+}
