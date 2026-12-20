@@ -194,3 +194,44 @@ section{padding:clamp(72px,10vw,120px) 0}
  .prin{gap:10px;margin-top:20px}.prin div{padding:16px}.prin h3{font-size:17px;margin:6px 0 4px}.prin p{font-size:14px;margin:0}
  .learn{gap:10px}.cred{padding:16px;gap:6px}.cred h3{font-size:16.5px}.cred p{font-size:13.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 }
+
+/* Marca MyDots en la tarjeta de servicios */
+.door.main .mdm{position:absolute;top:22px;right:22px;z-index:1;width:46px;height:46px;padding:9px;border-radius:13px;background:rgba(10,13,22,.72);border:1px solid var(--line-2);box-shadow:0 10px 26px -12px rgba(122,168,255,.5);transition:transform .3s var(--ease)}
+.door.main .mdm svg{display:block;width:100%;height:100%}
+.door.main:hover .mdm{transform:rotate(-6deg) scale(1.06)}
+.door.main .sig{padding-right:60px}
+@media (max-width:760px){.door.main .mdm{top:16px;right:16px;width:38px;height:38px;padding:7px;border-radius:11px}.door.main .sig{padding-right:48px}}
+@media (prefers-reduced-motion:reduce){.door.main .mdm{transition:none}}
+
+/* P0 20/12 */
+/* 1 · hero legible desde el primer cuadro */
+.hero .rv{opacity:1;transform:none;transition:none}
+/* 3 · línea return siempre visible (más clara al pasar el mouse) */
+.door .ret{opacity:.8;transform:none;color:#9aa3b8}
+.door:hover .ret{opacity:1}
+/* 4 · tarjeta de Meli Propuestas equilibrada */
+.door.work{justify-content:center}
+.door.work .sig{font-size:12.5px}
+.door.work .sig .tk-c{white-space:nowrap}
+.door.work .links{margin-top:6px}
+/* 5 · pie: código del sitio a la derecha en la misma fila */
+.ft-site .wrap{flex-wrap:nowrap;align-items:baseline}
+.ft-site .wrap>a{flex:none;white-space:nowrap}
+@media (max-width:760px){.ft-site .wrap{flex-direction:column;align-items:center;text-align:center;gap:10px}}
+/* 6 · enlace dentro del texto de contacto */
+.contact p a{color:var(--tx);text-decoration:underline;text-decoration-color:rgba(127,227,236,.6);text-underline-offset:3px}
+.contact p a:hover{text-decoration-color:var(--c1)}
+/* 8 · foto personal (se muestra sólo si hay data-src) */
+.foto{width:88px;height:88px;margin:0 0 16px;padding:3px;border-radius:50%;background:linear-gradient(135deg,#7fe3ec,#7aa8ff 45%,#c59bff 75%,#ffb39a)}
+.foto img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%;border:3px solid var(--ink,#0a0d16)}
+@media (max-width:760px){.foto{width:72px;height:72px;margin:0 auto 14px}}
+/* selector de idioma (ES · EN · 繁 · 简) */
+.hd .wrap{gap:18px}
+.hd .nav{margin-left:auto}
+.lng{display:flex;gap:2px;padding:3px;border:1px solid var(--line-2);border-radius:999px;flex:none}
+.lng a{font:600 12px/1 var(--fb);color:var(--tx-3);padding:6px 9px;border-radius:999px;text-decoration:none;transition:color .2s,background .2s}
+.lng a:hover{color:var(--tx)}
+.lng a[aria-current]{background:var(--tx);color:#0a0d16}
+@media (max-width:760px){.lng a{padding:6px 8px;font-size:11.5px}}
+:lang(zh) .hl{letter-spacing:0}
+:lang(zh) .acc{font-family:var(--mono),"Microsoft JhengHei","PingFang TC","Noto Sans CJK TC",sans-serif}

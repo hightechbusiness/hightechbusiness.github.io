@@ -3,6 +3,9 @@
 if(window.top!==window.self){try{window.top.location.replace(window.self.location.href)}catch(e){document.documentElement.style.visibility="hidden"}}
 /* Dirección del sitio de servicios. Vacía = todavía no es público (muestra "Muy pronto"). */
 const SERVICIOS_URL='https://mydots.pages.dev/';
+/* idioma de la página (es, en, zh-Hant, zh-Hans) */
+const LG=document.documentElement.lang||'es';
+const TX={en:{suf:'en/',pf:'profile',fn:'introduce',hola:'hello',neg:'business',dat:'data',rot:[['tools','introduce','"hello"'],['dashboards','visualize','your_data'],['automations','automate','repetitive_tasks'],['websites','publish','your_business'],['applied AI','add_ai','your_team']]},'zh-Hant':{suf:'zh-hant/',pf:'profile',fn:'introduce',hola:'你好',neg:'商業',dat:'數據',rot:[['工具','introduce','"你好"'],['儀表板','visualize','your_data'],['自動化流程','automate','repetitive_tasks'],['網站','publish','your_business'],['AI 應用','add_ai','your_team']]},'zh-Hans':{suf:'zh-hans/',pf:'profile',fn:'introduce',hola:'你好',neg:'商业',dat:'数据',rot:[['工具','introduce','"你好"'],['仪表板','visualize','your_data'],['自动化流程','automate','repetitive_tasks'],['网站','publish','your_business'],['AI 应用','add_ai','your_team']]}}[LG]||{suf:'',pf:'perfil',fn:'presentar',hola:'hola',neg:'negocio',dat:'datos',rot:[['herramientas','presentar','"hola"'],['tableros','visualizar','tus_datos'],['automatizaciones','automatizar','tareas_repetidas'],['páginas web','publicar','tu_negocio'],['IA aplicada','sumar_ia','tu_equipo']]};
 (()=>{
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,sl=ms=>new Promise(r=>setTimeout(r,ms));
 /* aparición */
@@ -12,17 +15,28 @@ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 document.querySelectorAll('.js-mail').forEach(a=>{const m=a.dataset.u+'@'+a.dataset.d;a.href='mailto:'+m+(a.dataset.s?'?subject='+encodeURIComponent(a.dataset.s):'');if(a.classList.contains('js-mailtext'))a.textContent=m});
 /* puerta de servicios */
 const d=document.getElementById('dServ');
-if(SERVICIOS_URL){d.href=SERVICIOS_URL}else{d.removeAttribute('href');d.style.cursor='default';document.getElementById('soon').hidden=false}
-/* línea Python + palabra tipeada */
+if(SERVICIOS_URL){d.href=SERVICIOS_URL+TX.suf}else{d.removeAttribute('href');d.style.cursor='default';document.getElementById('soon').hidden=false}
+/* foto personal: se activa cuando #foto tiene data-src */
+const fo=document.getElementById('foto');if(fo&&fo.dataset.src){const im=new Image(400,400);im.src=fo.dataset.src;im.alt=fo.dataset.alt||'';im.decoding='async';fo.appendChild(im);fo.hidden=false}
+/* línea Python */
 const py=document.getElementById('py'),lines=py.querySelectorAll('.ln'),acc=document.querySelector('.hl .acc'),w=acc.querySelector('.w'),word=w.textContent;
-const L=[['<span class="tk-p">&gt;&gt;&gt; </span>','<span class="tk-k">from</span> <span class="tk-m">martin_yu</span> <span class="tk-k">import</span> <span class="tk-m">perfil</span>'],['<span class="tk-p">&gt;&gt;&gt; </span>','<span class="tk-m">perfil</span>.<span class="tk-f">presentar</span>(<span class="tk-s">"hola"</span>)']];
+const L=[['<span class="tk-p">&gt;&gt;&gt; </span>','<span class="tk-k">from</span> <span class="tk-m">martin_yu</span> <span class="tk-k">import</span> <span class="tk-m">'+TX.pf+'</span>'],['<span class="tk-p">&gt;&gt;&gt; </span>','<span class="tk-m">'+TX.pf+'</span>.<span class="tk-f">'+TX.fn+'</span>(<span class="tk-s">"'+TX.hola+'"</span>)']];
 async function typeHTML(el,prefix,html){const t=document.createElement('div');t.innerHTML=html;const txt=t.textContent;
  for(let i=1;i<=txt.length;i++){let n=i;const out=document.createElement('div');(function walk(s,dd){for(const node of s.childNodes){if(n<=0)break;if(node.nodeType===3){const x=node.textContent.slice(0,n);n-=x.length;dd.appendChild(document.createTextNode(x))}else{const c=node.cloneNode(false);dd.appendChild(c);walk(node,c)}}})(t,out);el.innerHTML=prefix+out.innerHTML+'<span class="cur"></span>';await sl(i<4?55:24)}
  el.innerHTML=prefix+html}
 (async()=>{if(RM){lines.forEach((l,i)=>l.innerHTML=L[i].join(''));return}
- w.textContent='\u00a0';acc.classList.add('typing');await sl(450);
+ acc.classList.add('typing');await sl(300);
  for(let i=0;i<2;i++){await typeHTML(lines[i],L[i][0],L[i][1]);await sl(240)}
- let o='';for(const ch of word){o+=ch;w.textContent=o;await sl(65)}acc.classList.remove('typing')})();
+ acc.classList.remove('typing');
+ /* rotación al estilo MyDots: borra la palabra, reescribe la línea Python y tipea la siguiente */
+ const R=TX.rot,line2=a=>'<span class="tk-m">'+TX.pf+'</span>.<span class="tk-f">'+a[1]+'</span>(<span class="'+(a[2][0]==='"'?'tk-s':'tk-a')+'">'+a[2]+'</span>)';
+ const hero=document.querySelector('.hero');let onScr=true;new IntersectionObserver(es=>{onScr=es[0].isIntersecting},{threshold:0}).observe(hero);
+ const idle=async()=>{while(document.hidden||!onScr)await sl(500)};
+ for(let k=1;;k=(k+1)%R.length){await sl(2600);await idle();
+  acc.classList.add('typing');let t=w.textContent;while(t.length){t=t.slice(0,-1);w.textContent=t||'\u00a0';await sl(28)}
+  await typeHTML(lines[1],L[1][0],line2(R[k]));await sl(160);
+  for(const ch of R[k][0]){t+=ch;w.textContent=t;await sl(60)}acc.classList.remove('typing')}
+})();
 })();
 
 
@@ -39,19 +53,19 @@ function fib(n,R,cx,col1,col2,grp){const out=[];const ga=Math.PI*(3-Math.sqrt(5)
 function build(m){mode=m;P=[];E=[];const k=MOB?.55:1;
  if(m==='esferas'){const R=118,d=72;const a=fib(Math.round(620*k),R,-d,A,A2,0),b=fib(Math.round(620*k),R,d,B,B2,1);
   for(const p of a){if(Math.hypot(p.x-d,p.y,p.z)<R)p.common=1}for(const p of b){if(Math.hypot(p.x+d,p.y,p.z)<R)p.common=1}
-  P=a.concat(b);labels=[{t:'negocio',x:-d-R-18,y:0,z:0,c:A},{t:'datos',x:d+R+18,y:0,z:0,c:B}]}
+  P=a.concat(b);labels=[{t:TX.neg,x:-d-R-18,y:0,z:0,c:A},{t:TX.dat,x:d+R+18,y:0,z:0,c:B}]}
  if(m==='anillos'){const Rm=92,r=30,d=52,nu=MOB?52:84,nv=MOB?12:18;
   for(let i=0;i<nu;i++)for(let j=0;j<nv;j++){const u=i/nu*Math.PI*2,v=j/nv*Math.PI*2,cx=(Rm+r*Math.cos(v));
    const pa={x:-d+cx*Math.cos(u),y:cx*Math.sin(u),z:r*Math.sin(v),c:mix(A,A2,i/nu),g:0};
    const pb={x:d+cx*Math.cos(u),y:r*Math.sin(v),z:cx*Math.sin(u),c:mix(B,B2,i/nu),g:1};P.push(pa,pb)}
   for(const p of P){const o=p.g?{x:-d,ax:'z'}:{x:d,ax:'y'};const dx=p.x-o.x;let dist;
    if(p.g){const q=Math.hypot(dx,p.y)-Rm;dist=Math.hypot(q,p.z)}else{const q=Math.hypot(dx,p.z)-Rm;dist=Math.hypot(q,p.y)}if(dist<r*1.35)p.common=1}
-  labels=[{t:'negocio',x:-d-Rm-r-10,y:0,z:0,c:A},{t:'datos',x:d+Rm+r+10,y:0,z:0,c:B}]}
+  labels=[{t:TX.neg,x:-d-Rm-r-10,y:0,z:0,c:A},{t:TX.dat,x:d+Rm+r+10,y:0,z:0,c:B}]}
  if(m==='red'){const n=MOB?34:56;const mk=(cx,col1,col2,g)=>{const arr=[];for(let i=0;i<n;i++){const t=Math.random()*Math.PI*2,ph=Math.acos(2*Math.random()-1),rr=60+Math.random()*48;arr.push({x:cx+rr*Math.sin(ph)*Math.cos(t),y:rr*Math.cos(ph),z:rr*Math.sin(ph)*Math.sin(t),c:mix(col1,col2,Math.random()),g,node:1})}return arr};
   const a=mk(-118,A,A2,0),b=mk(118,B,B2,1);const hub={x:0,y:0,z:0,c:G,g:2,node:1,hub:1,common:1};P=a.concat(b,[hub]);
   const link=(arr)=>{for(const p of arr){const near=arr.filter(q=>q!==p).sort((u,v)=>Math.hypot(u.x-p.x,u.y-p.y,u.z-p.z)-Math.hypot(v.x-p.x,v.y-p.y,v.z-p.z)).slice(0,2);for(const q of near)E.push([p,q,0])}};link(a);link(b);
   const near=(arr,x)=>arr.slice().sort((u,v)=>Math.abs(u.x-x)-Math.abs(v.x-x)).slice(0,5);for(const p of near(a,0))E.push([p,hub,1]);for(const p of near(b,0))E.push([p,hub,1]);
-  labels=[{t:'negocio',x:-118,y:-130,z:0,c:A},{t:'datos',x:118,y:-130,z:0,c:B}]}
+  labels=[{t:TX.neg,x:-118,y:-130,z:0,c:A},{t:TX.dat,x:118,y:-130,z:0,c:B}]}
 }
 build('red');
 /* línea de luz: dos haces recorren un ∞ y se cruzan en el centro */

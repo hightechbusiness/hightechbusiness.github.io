@@ -22,7 +22,7 @@ Contacto profesional: thehightechbusiness@gmail.com · [LinkedIn](https://www.li
 
 ## Versión
 
-Perfil v1.5 · estilo MyDots (18/12/2026). La portada anterior (v0.3.2, la gota con ondas) queda en el historial del repositorio.
+Perfil v1.6 · en español, inglés y chino (tradicional y simplificado), con selector de idioma (20/12/2026). Perfil v1.5 · estilo MyDots (18/12/2026). La portada anterior (v0.3.2, la gota con ondas) queda en el historial del repositorio.
 
 ## Autoría y permisos
 
